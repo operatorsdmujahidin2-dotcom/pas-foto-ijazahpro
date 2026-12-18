@@ -1,0 +1,25 @@
+{
+  "name": "Studio Pas Foto Ijazah 3x4",
+  "short_name": "Pas Foto 3x4",
+  "description": "Aplikasi edit pas foto ijazah 3x4 massal: Preset B&W/Lab, Retouch, Pencahayaan Manual, Kuas Pintar, Rotasi, dan Export ZIP.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
